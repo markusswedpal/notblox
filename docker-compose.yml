@@ -84,6 +84,22 @@ services:
         max-size: '10m'
         max-file: '3'
 
+  game_animals_and_things:
+    image: ghcr.io/iercann/notblox-game-server:latest
+    environment:
+      - GAME_SCRIPT=animalsAndThingsScript.ts
+      - GAME_TICKRATE=20
+      - NODE_ENV=production
+      - FRONTEND_URL=https://www.notblox.online
+    expose:
+      - '8001'
+    restart: unless-stopped
+    logging:
+      driver: 'json-file'
+      options:
+        max-size: '10m'
+        max-file: '3'
+
   monitor-logs:
     build: ./monitor
     environment:
