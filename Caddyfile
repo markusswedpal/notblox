@@ -47,6 +47,17 @@ back.notblox.online {
 		}
 	}
 
+	@animals path /animal-and-things /animal-and-things/*
+	handle @animals {
+		uri strip_prefix /animal-and-things
+		reverse_proxy game_animals_and_things:8001 {
+			flush_interval -1
+			stream_timeout 24h
+			stream_close_delay 5m
+			header_up X-Real-IP {client_ip}
+		}
+	}
+
 	respond /* "Not Found" 404
 
 	log {
