@@ -60,22 +60,22 @@ interface MutationData {
 // Every animal costs something different
 const SPECIES: SpeciesData[] = [
   { name: 'Chick', emoji: '🐤', price: 10, income: 1, file: 'Chick.glb' },
-  { name: 'Chicken', emoji: '🐔', price: 25, income: 2, file: 'Chicken.glb' },
-  { name: 'Cat', emoji: '🐱', price: 50, income: 4, file: 'Cat.glb' },
-  { name: 'Pig', emoji: '🐷', price: 100, income: 8, file: 'Pig.glb' },
-  { name: 'Sheep', emoji: '🐑', price: 200, income: 15, file: 'Sheep.glb' },
-  { name: 'Dog', emoji: '🐶', price: 400, income: 30, file: 'Dog.glb' },
-  { name: 'Raccoon', emoji: '🦝', price: 800, income: 60, file: 'Raccoon.glb' },
-  { name: 'Horse', emoji: '🐴', price: 1500, income: 110, file: 'Horse.glb' },
-  { name: 'Wolf', emoji: '🐺', price: 3000, income: 220, file: 'Wolf.glb' },
+  { name: 'Pig', emoji: '🐷', price: 25, income: 2, file: 'Pig.glb' },
+  { name: 'Chicken', emoji: '🐔', price: 50, income: 4, file: 'Chicken.glb' },
+  { name: 'Cat', emoji: '🐱', price: 75, income: 6, file: 'Cat.glb' },
+  { name: 'Sheep', emoji: '🐑', price: 120, income: 10, file: 'Sheep.glb' },
+  { name: 'Dog', emoji: '🐶', price: 250, income: 22, file: 'Dog.glb' },
+  { name: 'Raccoon', emoji: '🦝', price: 500, income: 45, file: 'Raccoon.glb' },
+  { name: 'Horse', emoji: '🐴', price: 1000, income: 90, file: 'Horse.glb' },
+  { name: 'Wolf', emoji: '🐺', price: 2000, income: 180, file: 'Wolf.glb' },
 ]
 
 // Mutations earn more money, but cost more
 const MUTATIONS: MutationData[] = [
   { name: '', emoji: '', weight: 78, priceMultiplier: 1, incomeMultiplier: 1, size: 1 },
   { name: 'Gold', emoji: '🟡', weight: 14, priceMultiplier: 2.5, incomeMultiplier: 3, size: 1.2 },
-  { name: 'Diamond', emoji: '💎', weight: 6, priceMultiplier: 6, incomeMultiplier: 8, size: 1.4 },
-  { name: 'Rainbow', emoji: '🌈', weight: 2, priceMultiplier: 15, incomeMultiplier: 25, size: 1.7 },
+  { name: 'Diamond', emoji: '💎', weight: 6, priceMultiplier: 7.5, incomeMultiplier: 8, size: 1.4 },
+  { name: 'Rainbow', emoji: '🌈', weight: 2, priceMultiplier: 20, incomeMultiplier: 25, size: 1.7 },
 ]
 
 interface Animal {
