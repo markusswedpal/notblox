@@ -7,7 +7,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: iercann/notblox-game-server
+  IMAGE_NAME: ${{ github.repository_owner }}/notblox-game-server
 
 jobs:
   build-push:
@@ -19,6 +19,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Lowercase image name
+        run: echo "IMAGE_NAME=${IMAGE_NAME,,}" >> "$GITHUB_ENV"
 
       - name: Log in to Registry
         uses: docker/login-action@v3
